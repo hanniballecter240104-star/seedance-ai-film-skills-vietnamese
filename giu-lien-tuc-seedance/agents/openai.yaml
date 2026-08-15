@@ -1,0 +1,4 @@
+interface:
+  display_name: "Giữ liên tục phim Seedance"
+  short_description: "Giữ continuity xuyên shot và cụm Seedance"
+  default_prompt: "Hãy dùng $giu-lien-tuc-seedance để lập prompt Seedance liên tục qua nhiều shot và cụm."

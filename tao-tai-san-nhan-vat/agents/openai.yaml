@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tạo tài sản nhân vật"
+  short_description: "Tạo Character Master nhất quán cho phim AI"
+  default_prompt: "Hãy dùng $tao-tai-san-nhan-vat để tạo tài sản nhân vật nhất quán từ mô tả của tôi."

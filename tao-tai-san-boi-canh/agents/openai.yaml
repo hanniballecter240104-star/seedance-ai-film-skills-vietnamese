@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tạo tài sản bối cảnh"
+  short_description: "Tạo Environment Master rõ không gian và vùng"
+  default_prompt: "Hãy dùng $tao-tai-san-boi-canh để tạo tài sản bối cảnh nhất quán từ mô tả của tôi."
